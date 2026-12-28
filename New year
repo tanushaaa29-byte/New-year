@@ -1,0 +1,22 @@
+Build a New Year 2027 website as a gift for my male best friend, using HTML, CSS and JavaScript, ready for GitHub Pages. It should look rich and detailed, not plain or minimal.
+
+LOOK
+- Background: a dreamy animated night sky in deep purple, blue and pink, with twinkling stars, glowing fairy lights, drifting confetti and soft bokeh.
+- Headings: an elegant calligraphy font (Great Vibes from Google Fonts) in glowing gold.
+- A playful, clumsy feel on the first two screens: tilted, wobbly buttons, glossy balloons floating up both sides, and real brainrot cat photos bouncing around the edges.
+- Use my cat images, cat1.png to cat8.png. Do not use emojis or drawn cats in their place.
+
+SCREEN 1
+"Do you want to enter the new year with me?" with "Yes" and "No" buttons.
+- No: show "TRY AGAIN YOU IDIOT" with a screen shake and one "Okay" button that returns to Screen 1.
+- Yes: go to Screen 2.
+
+SCREEN 2
+"Are you sure?" Fill the screen with many "Yes" buttons and only one "No" button, which runs away when the cursor comes near or when tapped. Any "Yes" goes to Screen 3.
+
+SCREEN 3
+- Large fireworks and a big heading: "Happy New Year Bachaaa".
+- A fast, endlessly looping film-style camera reel of his photos, named 1.jpg, 2.jpg, 3.jpg and so on.
+- Below it, a handwritten-style message with a typing animation. Do not write the message yourself. Leave a clearly marked empty MESSAGE variable for me to fill in.
+
+Keep all files in the main folder, make sure nothing important is covered by decorations, and comment the code.
