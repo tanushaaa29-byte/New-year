@@ -109,6 +109,11 @@ body.party .curtain::after{animation:tie .6s 4.6s both}
 /* load an emoji font so newer emojis don't show as boxes */
 #party #msg{font-family:"Caveat","Noto Color Emoji",cursive}
 #party h1{font-family:"Great Vibes","Noto Color Emoji",cursive}
+#voicebox{background:#fdf9ea;color:#80000a;border-radius:50px;padding:12px 18px;font:700 26px "Caveat",cursive;position:relative;z-index:2}
+#voice{max-width:60vw;display:block}
+#voicebox{flex:none;margin-bottom:40px}
+#voicebox{display:none}
+#voicebox.ready{display:block}
 </style>
 </head>
 <body>
@@ -150,6 +155,12 @@ body.party .curtain::after{animation:tie .6s 4.6s both}
   <h1>Happy New Year Bachaaa 🎀❤️🧿</h1>
   <div id="reel"><div id="track"></div></div>
   <p id="msg"></p>
+  <div id="voicebox"><p>Press play 🎀</p>
+    <audio id="voice" controls preload="metadata">
+      <source src="voice.mp3" type="audio/mpeg">
+      <source src="voice.m4a" type="audio/mp4">
+      <source src="voice.ogg" type="audio/ogg">
+    </audio></div>
 </section>
 
 <div id="lights"></div>
@@ -227,7 +238,7 @@ function party() {
   const letters = Array.from(MESSAGE);
   const t = setInterval(() => {
     $('msg').textContent = letters.slice(0, ++i).join('');
-    if (i >= letters.length) clearInterval(t);
+    if (i >= letters.length) { clearInterval(t); $('voicebox').classList.add('ready'); }
   }, 25);
 }
 
